@@ -289,7 +289,7 @@ function dazzling_scripts() {
 	wp_register_script( 'dazzling-jquery-compat', get_template_directory_uri() . '/inc/js/jquery-compat.js', array( 'jquery' ), DAZZLING_VERSION, true );
 
 	// Bootstrap 3.4.1 with its jQuery version guard patched to accept jQuery 4.
-	wp_enqueue_script( 'dazzling-bootstrapjs', get_template_directory_uri() . '/inc/js/bootstrap.min.js', array( 'jquery', 'dazzling-jquery-compat' ), '3.4.1-dazzling.1', true );
+	wp_enqueue_script( 'dazzling-bootstrapjs', get_template_directory_uri() . '/inc/js/bootstrap.min.js', array( 'jquery', 'dazzling-jquery-compat' ), '3.4.1-dazzling.2', true );
 
 	if ( $dazzling_slider_active ) {
 		wp_enqueue_script( 'dazzling-flexslider', get_template_directory_uri() . '/inc/js/flexslider.min.js', array( 'jquery', 'dazzling-jquery-compat' ), '2.7.2', true );
